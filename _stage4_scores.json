@@ -1,0 +1,849 @@
+{
+  "overall": {
+    "total": 84,
+    "pass": 84
+  },
+  "results": {
+    "continuation-patterns": {
+      "total": 6,
+      "pass": 6,
+      "cases": [
+        {
+          "id": "should-trigger-01",
+          "type": "should_trigger",
+          "top1": "continuation-patterns",
+          "top1_score": 49,
+          "self_score": 49,
+          "ok": true,
+          "prompt": "上涨途中出现一个对称三角形，这是整理还是会反转？"
+        },
+        {
+          "id": "should-trigger-02",
+          "type": "should_trigger",
+          "top1": "continuation-patterns",
+          "top1_score": 48,
+          "self_score": 48,
+          "ok": true,
+          "prompt": "急涨之后横着收出个小旗形，后面还能继续涨吗？"
+        },
+        {
+          "id": "should-trigger-03",
+          "type": "should_trigger",
+          "top1": "continuation-patterns",
+          "top1_score": 33,
+          "self_score": 33,
+          "ok": true,
+          "prompt": "这图形高点越来越高低点越来越低，是不是喇叭形？还能跟突破吗？"
+        },
+        {
+          "id": "should-not-trigger-01",
+          "type": "should_not_trigger",
+          "top1": "reversal-patterns",
+          "top1_score": 64,
+          "self_score": 2,
+          "ok": true,
+          "prompt": "头肩底颈线突破了，目标位到哪里？"
+        },
+        {
+          "id": "should-not-trigger-02",
+          "type": "should_not_trigger",
+          "top1": "trend-tools",
+          "top1_score": 33,
+          "self_score": 1,
+          "ok": true,
+          "prompt": "这个前高一直压着价格，是不是阻力位？"
+        },
+        {
+          "id": "edge-01",
+          "type": "edge_case",
+          "top1": "continuation-patterns",
+          "top1_score": 53,
+          "self_score": 53,
+          "ok": true,
+          "prompt": "矩形箱体震荡很久了，突破之后是继续原趋势还是反转？"
+        }
+      ]
+    },
+    "dow-theory-framework": {
+      "total": 6,
+      "pass": 6,
+      "cases": [
+        {
+          "id": "should-trigger-01",
+          "type": "should_trigger",
+          "top1": "dow-theory-framework",
+          "top1_score": 96,
+          "self_score": 96,
+          "ok": true,
+          "prompt": "现在大盘到底算不算牛市？趋势还在不在？"
+        },
+        {
+          "id": "should-trigger-02",
+          "type": "should_trigger",
+          "top1": "dow-theory-framework",
+          "top1_score": 80,
+          "self_score": 80,
+          "ok": true,
+          "prompt": "主要趋势、次要趋势、短暂趋势这三者怎么区分？"
+        },
+        {
+          "id": "should-trigger-03",
+          "type": "should_trigger",
+          "top1": "dow-theory-framework",
+          "top1_score": 176,
+          "self_score": 176,
+          "ok": true,
+          "prompt": "股票指数创了新高，但债券指数没跟上，按道氏理论的相互验证原则这能确认主要趋势"
+        },
+        {
+          "id": "should-not-trigger-01",
+          "type": "should_not_trigger",
+          "top1": "trend-tools",
+          "top1_score": 48,
+          "self_score": 16,
+          "ok": true,
+          "prompt": "帮我画一下这条上升趋势线，然后看有没有被跌破"
+        },
+        {
+          "id": "should-not-trigger-02",
+          "type": "should_not_trigger",
+          "top1": "reversal-patterns",
+          "top1_score": 32,
+          "self_score": 0,
+          "ok": true,
+          "prompt": "这个双重顶是不是已经成型了，能空吗？"
+        },
+        {
+          "id": "edge-01",
+          "type": "edge_case",
+          "top1": "dow-theory-framework",
+          "top1_score": 112,
+          "self_score": 112,
+          "ok": true,
+          "prompt": "工业指数持续新高，但运输指数迟迟不确认，按道氏理论主要趋势还有效吗？"
+        }
+      ]
+    },
+    "elliott-wave": {
+      "total": 6,
+      "pass": 6,
+      "cases": [
+        {
+          "id": "should-trigger-01",
+          "type": "should_trigger",
+          "top1": "elliott-wave",
+          "top1_score": 47,
+          "self_score": 47,
+          "ok": true,
+          "prompt": "帮我数一下这只股票现在到底是第几浪？"
+        },
+        {
+          "id": "should-trigger-02",
+          "type": "should_trigger",
+          "top1": "elliott-wave",
+          "top1_score": 47,
+          "self_score": 47,
+          "ok": true,
+          "prompt": "这波上涨中间那段特别长，是不是延长浪？"
+        },
+        {
+          "id": "should-trigger-03",
+          "type": "should_trigger",
+          "top1": "elliott-wave",
+          "top1_score": 17,
+          "self_score": 17,
+          "ok": true,
+          "prompt": "五浪走完了，后面应该走什么浪、目标位怎么算？"
+        },
+        {
+          "id": "should-not-trigger-01",
+          "type": "should_not_trigger",
+          "top1": "time-cycles",
+          "top1_score": 32,
+          "self_score": 1,
+          "ok": true,
+          "prompt": "商品市场有个 28 天的周期，是不是快到底了可以抄底？"
+        },
+        {
+          "id": "should-not-trigger-02",
+          "type": "should_not_trigger",
+          "top1": "reversal-patterns",
+          "top1_score": 64,
+          "self_score": 1,
+          "ok": true,
+          "prompt": "头肩顶颈线跌破了，是不是要反转了？"
+        },
+        {
+          "id": "edge-01",
+          "type": "edge_case",
+          "top1": "elliott-wave",
+          "top1_score": 16,
+          "self_score": 16,
+          "ok": true,
+          "prompt": "这个走势我能数出好几种浪型，到底该信哪个？"
+        }
+      ]
+    },
+    "money-management": {
+      "total": 6,
+      "pass": 6,
+      "cases": [
+        {
+          "id": "should-trigger-01",
+          "type": "should_trigger",
+          "top1": "money-management",
+          "top1_score": 32,
+          "self_score": 32,
+          "ok": true,
+          "prompt": "我这笔交易止损设多少合适、仓位怎么定？"
+        },
+        {
+          "id": "should-trigger-02",
+          "type": "should_trigger",
+          "top1": "money-management",
+          "top1_score": 79,
+          "self_score": 79,
+          "ok": true,
+          "prompt": "报偿风险比 3:1 到底是什么意思，怎么算？"
+        },
+        {
+          "id": "should-trigger-03",
+          "type": "should_trigger",
+          "top1": "money-management",
+          "top1_score": 48,
+          "self_score": 48,
+          "ok": true,
+          "prompt": "亏损头寸上我能不能补点保证金摊平成本？"
+        },
+        {
+          "id": "should-not-trigger-01",
+          "type": "should_not_trigger",
+          "top1": "trading-tactics-checklist",
+          "top1_score": 17,
+          "self_score": 0,
+          "ok": true,
+          "prompt": "突破的时候应该预先进还是等回踩确认再进？"
+        },
+        {
+          "id": "should-not-trigger-02",
+          "type": "should_not_trigger",
+          "top1": "oscillators-contrarian",
+          "top1_score": 61,
+          "self_score": 0,
+          "ok": true,
+          "prompt": "RSI 到 78 了是不是超买该卖了？"
+        },
+        {
+          "id": "edge-01",
+          "type": "edge_case",
+          "top1": "money-management",
+          "top1_score": 33,
+          "self_score": 33,
+          "ok": true,
+          "prompt": "最近连赚好几笔，我想把投入市场的本金加大两倍，行不行？"
+        }
+      ]
+    },
+    "moving-averages": {
+      "total": 6,
+      "pass": 6,
+      "cases": [
+        {
+          "id": "should-trigger-01",
+          "type": "should_trigger",
+          "top1": "moving-averages",
+          "top1_score": 49,
+          "self_score": 49,
+          "ok": true,
+          "prompt": "均线金叉了是不是该买入？用什么周期比较好？"
+        },
+        {
+          "id": "should-trigger-02",
+          "type": "should_trigger",
+          "top1": "moving-averages",
+          "top1_score": 63,
+          "self_score": 63,
+          "ok": true,
+          "prompt": "听说四周规则很厉害，具体怎么操作？"
+        },
+        {
+          "id": "should-trigger-03",
+          "type": "should_trigger",
+          "top1": "moving-averages",
+          "top1_score": 17,
+          "self_score": 17,
+          "ok": true,
+          "prompt": "为什么我的均线策略一横盘就亏钱？"
+        },
+        {
+          "id": "should-not-trigger-01",
+          "type": "should_not_trigger",
+          "top1": "oscillators-contrarian",
+          "top1_score": 45,
+          "self_score": 0,
+          "ok": true,
+          "prompt": "RSI 到 75 了，是不是该卖了？"
+        },
+        {
+          "id": "should-not-trigger-02",
+          "type": "should_not_trigger",
+          "top1": "trend-tools",
+          "top1_score": 48,
+          "self_score": 2,
+          "ok": true,
+          "prompt": "这条趋势线斜率变平缓了，是不是要反转？"
+        },
+        {
+          "id": "edge-01",
+          "type": "edge_case",
+          "top1": "moving-averages",
+          "top1_score": 33,
+          "self_score": 33,
+          "ok": true,
+          "prompt": "均线刚死叉，但大趋势明明还是向上的，要不要卖？"
+        }
+      ]
+    },
+    "oscillators-contrarian": {
+      "total": 6,
+      "pass": 6,
+      "cases": [
+        {
+          "id": "should-trigger-01",
+          "type": "should_trigger",
+          "top1": "oscillators-contrarian",
+          "top1_score": 61,
+          "self_score": 61,
+          "ok": true,
+          "prompt": "RSI 都到 75 了，是不是超买了该卖？"
+        },
+        {
+          "id": "should-trigger-02",
+          "type": "should_trigger",
+          "top1": "oscillators-contrarian",
+          "top1_score": 76,
+          "self_score": 76,
+          "ok": true,
+          "prompt": "MACD 出现顶背离，是不是要反转了？"
+        },
+        {
+          "id": "should-trigger-03",
+          "type": "should_trigger",
+          "top1": "oscillators-contrarian",
+          "top1_score": 96,
+          "self_score": 96,
+          "ok": true,
+          "prompt": "看涨情绪一致数字都 85% 了，市场是不是要见顶？"
+        },
+        {
+          "id": "should-not-trigger-01",
+          "type": "should_not_trigger",
+          "top1": "moving-averages",
+          "top1_score": 49,
+          "self_score": 17,
+          "ok": true,
+          "prompt": "均线金叉了是不是该买入？用什么周期比较好？"
+        },
+        {
+          "id": "should-not-trigger-02",
+          "type": "should_not_trigger",
+          "top1": "trend-tools",
+          "top1_score": 48,
+          "self_score": 2,
+          "ok": true,
+          "prompt": "这条趋势线斜率变平缓了，是不是要反转？"
+        },
+        {
+          "id": "edge-01",
+          "type": "edge_case",
+          "top1": "oscillators-contrarian",
+          "top1_score": 61,
+          "self_score": 61,
+          "ok": true,
+          "prompt": "大牛市刚启动 RSI 就超买到 80，要不要先平仓等回调？"
+        }
+      ]
+    },
+    "point-figure": {
+      "total": 6,
+      "pass": 6,
+      "cases": [
+        {
+          "id": "should-trigger-01",
+          "type": "should_trigger",
+          "top1": "point-figure",
+          "top1_score": 110,
+          "self_score": 110,
+          "ok": true,
+          "prompt": "点数图到底怎么画，三点转向是什么意思？"
+        },
+        {
+          "id": "should-trigger-02",
+          "type": "should_trigger",
+          "top1": "point-figure",
+          "top1_score": 50,
+          "self_score": 50,
+          "ok": true,
+          "prompt": "用点数图怎么测算这波上涨的目标位？"
+        },
+        {
+          "id": "should-trigger-03",
+          "type": "should_trigger",
+          "top1": "point-figure",
+          "top1_score": 63,
+          "self_score": 63,
+          "ok": true,
+          "prompt": "瑞士法郎用 9 天转行的日内点数图好不好用？"
+        },
+        {
+          "id": "should-not-trigger-01",
+          "type": "should_not_trigger",
+          "top1": "ta-chart-basics",
+          "top1_score": 126,
+          "self_score": 4,
+          "ok": true,
+          "prompt": "这根蜡烛图收了个十字星，支撑阻挡怎么看？"
+        },
+        {
+          "id": "should-not-trigger-02",
+          "type": "should_not_trigger",
+          "top1": "trend-tools",
+          "top1_score": 48,
+          "self_score": 2,
+          "ok": true,
+          "prompt": "这条上升趋势线被跌破了，是不是要卖出？"
+        },
+        {
+          "id": "edge-01",
+          "type": "edge_case",
+          "top1": "point-figure",
+          "top1_score": 48,
+          "self_score": 48,
+          "ok": true,
+          "prompt": "点数图出了卖出信号，但我觉得只是小幅调整，能不能先不平多？"
+        }
+      ]
+    },
+    "reversal-patterns": {
+      "total": 6,
+      "pass": 6,
+      "cases": [
+        {
+          "id": "should-trigger-01",
+          "type": "should_trigger",
+          "top1": "reversal-patterns",
+          "top1_score": 48,
+          "self_score": 48,
+          "ok": true,
+          "prompt": "我看这个股票走出了头肩顶，颈线好像要跌破，是不是可以做空了？"
+        },
+        {
+          "id": "should-trigger-02",
+          "type": "should_trigger",
+          "top1": "reversal-patterns",
+          "top1_score": 33,
+          "self_score": 33,
+          "ok": true,
+          "prompt": "价格到了前高附近又下来了，是不是双重顶要做空？"
+        },
+        {
+          "id": "should-trigger-03",
+          "type": "should_trigger",
+          "top1": "reversal-patterns",
+          "top1_score": 32,
+          "self_score": 32,
+          "ok": true,
+          "prompt": "头肩底完成的话，目标位大概到哪里？"
+        },
+        {
+          "id": "should-not-trigger-01",
+          "type": "should_not_trigger",
+          "top1": "continuation-patterns",
+          "top1_score": 95,
+          "self_score": 0,
+          "ok": true,
+          "prompt": "这个三角形整理完了，是要继续上涨吗？"
+        },
+        {
+          "id": "should-not-trigger-02",
+          "type": "should_not_trigger",
+          "top1": "trend-tools",
+          "top1_score": 33,
+          "self_score": 1,
+          "ok": true,
+          "prompt": "这条上升趋势线还没破，趋势应该还在吧？"
+        },
+        {
+          "id": "edge-01",
+          "type": "edge_case",
+          "top1": "reversal-patterns",
+          "top1_score": 34,
+          "self_score": 34,
+          "ok": true,
+          "prompt": "价格快速暴跌又快速拉回，是不是 V 形反转？"
+        }
+      ]
+    },
+    "ta-chart-basics": {
+      "total": 6,
+      "pass": 6,
+      "cases": [
+        {
+          "id": "should-trigger-01",
+          "type": "should_trigger",
+          "top1": "ta-chart-basics",
+          "top1_score": 50,
+          "self_score": 50,
+          "ok": true,
+          "prompt": "我刚开始学技术分析，K线图上一根根竖线到底代表什么意思？怎么看？"
+        },
+        {
+          "id": "should-trigger-02",
+          "type": "should_trigger",
+          "top1": "ta-chart-basics",
+          "top1_score": 50,
+          "self_score": 50,
+          "ok": true,
+          "prompt": "分析一只股票好几年的走势，用日线图好像不够，应该看周线还是月线？"
+        },
+        {
+          "id": "should-trigger-03",
+          "type": "should_trigger",
+          "top1": "ta-chart-basics",
+          "top1_score": 80,
+          "self_score": 80,
+          "ok": true,
+          "prompt": "画长期商品价格走势，算术刻度和对数刻度哪个更合适？"
+        },
+        {
+          "id": "should-not-trigger-01",
+          "type": "should_not_trigger",
+          "top1": "reversal-patterns",
+          "top1_score": 16,
+          "self_score": 0,
+          "ok": true,
+          "prompt": "黄金突破了前高，是不是该买入了？"
+        },
+        {
+          "id": "should-not-trigger-02",
+          "type": "should_not_trigger",
+          "top1": "continuation-patterns",
+          "top1_score": 0,
+          "self_score": 0,
+          "ok": true,
+          "prompt": "这家公司财报超预期，估值贵不贵？"
+        },
+        {
+          "id": "edge-01",
+          "type": "edge_case",
+          "top1": "ta-chart-basics",
+          "top1_score": 78,
+          "self_score": 78,
+          "ok": true,
+          "prompt": "我刚入门，想搞懂一根蜡烛图（K线）里的开盘、收盘、最高、最低四个价怎么读？"
+        }
+      ]
+    },
+    "ta-philosophy": {
+      "total": 6,
+      "pass": 6,
+      "cases": [
+        {
+          "id": "should-trigger-01",
+          "type": "should_trigger",
+          "top1": "ta-philosophy",
+          "top1_score": 50,
+          "self_score": 50,
+          "ok": true,
+          "prompt": "技术分析到底靠不靠谱？感觉就是看图猜涨跌，是不是玄学？"
+        },
+        {
+          "id": "should-trigger-02",
+          "type": "should_trigger",
+          "top1": "ta-philosophy",
+          "top1_score": 132,
+          "self_score": 132,
+          "ok": true,
+          "prompt": "技术分析和基本面分析到底有什么区别？我该信哪个？"
+        },
+        {
+          "id": "should-trigger-03",
+          "type": "should_trigger",
+          "top1": "ta-philosophy",
+          "top1_score": 96,
+          "self_score": 96,
+          "ok": true,
+          "prompt": "随机行走理论说价格不可预测，那画图表还有什么用？"
+        },
+        {
+          "id": "should-not-trigger-01",
+          "type": "should_not_trigger",
+          "top1": "reversal-patterns",
+          "top1_score": 95,
+          "self_score": 1,
+          "ok": true,
+          "prompt": "这个头肩顶形态完成了吗，能不能做空？"
+        },
+        {
+          "id": "should-not-trigger-02",
+          "type": "should_not_trigger",
+          "top1": "money-management",
+          "top1_score": 79,
+          "self_score": 0,
+          "ok": true,
+          "prompt": "帮我算一下这笔交易报偿风险比够不够 3:1"
+        },
+        {
+          "id": "edge-01",
+          "type": "edge_case",
+          "top1": "ta-philosophy",
+          "top1_score": 64,
+          "self_score": 64,
+          "ok": true,
+          "prompt": "既然历史会重演，那我把过去走势直接套用到下个月行不行？"
+        }
+      ]
+    },
+    "time-cycles": {
+      "total": 6,
+      "pass": 6,
+      "cases": [
+        {
+          "id": "should-trigger-01",
+          "type": "should_trigger",
+          "top1": "time-cycles",
+          "top1_score": 48,
+          "self_score": 48,
+          "ok": true,
+          "prompt": "CRB 指数好像有个 10 个月的周期，能不能用来择时？"
+        },
+        {
+          "id": "should-trigger-02",
+          "type": "should_trigger",
+          "top1": "time-cycles",
+          "top1_score": 80,
+          "self_score": 80,
+          "ok": true,
+          "prompt": "最近这波上涨的天数比下跌天数长，周期上怎么看后面对？"
+        },
+        {
+          "id": "should-trigger-03",
+          "type": "should_trigger",
+          "top1": "time-cycles",
+          "top1_score": 63,
+          "self_score": 63,
+          "ok": true,
+          "prompt": "大豆是不是每年 4 到 7 月容易见顶？这算季节性吗？"
+        },
+        {
+          "id": "should-not-trigger-01",
+          "type": "should_not_trigger",
+          "top1": "elliott-wave",
+          "top1_score": 94,
+          "self_score": 0,
+          "ok": true,
+          "prompt": "帮我数一下现在是第几浪、这波是不是延长浪？"
+        },
+        {
+          "id": "should-not-trigger-02",
+          "type": "should_not_trigger",
+          "top1": "moving-averages",
+          "top1_score": 33,
+          "self_score": 2,
+          "ok": true,
+          "prompt": "均线刚金叉，是不是趋势要起来了可以买？"
+        },
+        {
+          "id": "edge-01",
+          "type": "edge_case",
+          "top1": "time-cycles",
+          "top1_score": 17,
+          "self_score": 17,
+          "ok": true,
+          "prompt": "周期说该到底了，但价格明明还在往下破位，能不能抄底？"
+        }
+      ]
+    },
+    "trading-tactics-checklist": {
+      "total": 6,
+      "pass": 6,
+      "cases": [
+        {
+          "id": "should-trigger-01",
+          "type": "should_trigger",
+          "top1": "trading-tactics-checklist",
+          "top1_score": 34,
+          "self_score": 34,
+          "ok": true,
+          "prompt": "做交易前我应该按什么清单逐项核对？"
+        },
+        {
+          "id": "should-trigger-02",
+          "type": "should_trigger",
+          "top1": "trading-tactics-checklist",
+          "top1_score": 97,
+          "self_score": 97,
+          "ok": true,
+          "prompt": "我想定个入市时机策略——价格突破时是预先进、当场追、还是等回踩确认再进？"
+        },
+        {
+          "id": "should-trigger-03",
+          "type": "should_trigger",
+          "top1": "trading-tactics-checklist",
+          "top1_score": 51,
+          "self_score": 51,
+          "ok": true,
+          "prompt": "做交易前我怎么把研究从长期逐步下钻到短期、最后用日内图精确择时找买点？"
+        },
+        {
+          "id": "should-not-trigger-01",
+          "type": "should_not_trigger",
+          "top1": "money-management",
+          "top1_score": 50,
+          "self_score": 3,
+          "ok": true,
+          "prompt": "单市场最多投总资本的多少、止损距离怎么定？"
+        },
+        {
+          "id": "should-not-trigger-02",
+          "type": "should_not_trigger",
+          "top1": "dow-theory-framework",
+          "top1_score": 17,
+          "self_score": 1,
+          "ok": true,
+          "prompt": "现在这个市场的主趋势是向上还是向下？"
+        },
+        {
+          "id": "edge-01",
+          "type": "edge_case",
+          "top1": "trading-tactics-checklist",
+          "top1_score": 63,
+          "self_score": 63,
+          "ok": true,
+          "prompt": "新闻头条都在说这波要大涨，我是不是该重仓跟进？"
+        }
+      ]
+    },
+    "trend-tools": {
+      "total": 6,
+      "pass": 6,
+      "cases": [
+        {
+          "id": "should-trigger-01",
+          "type": "should_trigger",
+          "top1": "trend-tools",
+          "top1_score": 33,
+          "self_score": 33,
+          "ok": true,
+          "prompt": "这个价格跌到前期低点附近了，是不是支撑位可以买？"
+        },
+        {
+          "id": "should-trigger-02",
+          "type": "should_trigger",
+          "top1": "trend-tools",
+          "top1_score": 49,
+          "self_score": 49,
+          "ok": true,
+          "prompt": "价格跌破上升趋势线了，是不是趋势坏了？"
+        },
+        {
+          "id": "should-trigger-03",
+          "type": "should_trigger",
+          "top1": "trend-tools",
+          "top1_score": 17,
+          "self_score": 17,
+          "ok": true,
+          "prompt": "上涨中回调，大概回撤到多少可以加仓？"
+        },
+        {
+          "id": "should-not-trigger-01",
+          "type": "should_not_trigger",
+          "top1": "dow-theory-framework",
+          "top1_score": 64,
+          "self_score": 16,
+          "ok": true,
+          "prompt": "现在是主要上升趋势还是只是短暂反弹？"
+        },
+        {
+          "id": "should-not-trigger-02",
+          "type": "should_not_trigger",
+          "top1": "reversal-patterns",
+          "top1_score": 48,
+          "self_score": 17,
+          "ok": true,
+          "prompt": "这个头肩顶颈线跌破了，是不是可以做空？"
+        },
+        {
+          "id": "edge-01",
+          "type": "edge_case",
+          "top1": "trend-tools",
+          "top1_score": 65,
+          "self_score": 65,
+          "ok": true,
+          "prompt": "今天一根大阴线创了新高又跌回来，这是不是关键反转日、趋势要转了？"
+        }
+      ]
+    },
+    "volume-open-interest": {
+      "total": 6,
+      "pass": 6,
+      "cases": [
+        {
+          "id": "should-trigger-01",
+          "type": "should_trigger",
+          "top1": "volume-open-interest",
+          "top1_score": 48,
+          "self_score": 48,
+          "ok": true,
+          "prompt": "股价突破前高但成交量没跟上，这个突破可靠吗？"
+        },
+        {
+          "id": "should-trigger-02",
+          "type": "should_trigger",
+          "top1": "volume-open-interest",
+          "top1_score": 63,
+          "self_score": 63,
+          "ok": true,
+          "prompt": "持仓兴趣一直在增加，是不是说明大家越来越看好？"
+        },
+        {
+          "id": "should-trigger-03",
+          "type": "should_trigger",
+          "top1": "volume-open-interest",
+          "top1_score": 17,
+          "self_score": 17,
+          "ok": true,
+          "prompt": "价格暴涨伴随天量，这是不是胀爆、快到顶了？"
+        },
+        {
+          "id": "should-not-trigger-01",
+          "type": "should_not_trigger",
+          "top1": "oscillators-contrarian",
+          "top1_score": 61,
+          "self_score": 1,
+          "ok": true,
+          "prompt": "RSI 到了 80，是不是超买了该卖？"
+        },
+        {
+          "id": "should-not-trigger-02",
+          "type": "should_not_trigger",
+          "top1": "trend-tools",
+          "top1_score": 48,
+          "self_score": 1,
+          "ok": true,
+          "prompt": "这条趋势线被跌破了，趋势坏了吗？"
+        },
+        {
+          "id": "edge-01",
+          "type": "edge_case",
+          "top1": "volume-open-interest",
+          "top1_score": 95,
+          "self_score": 95,
+          "ok": true,
+          "prompt": "我看的是期货，成交量分析和股票一样看吗，持仓兴趣又该怎么用？"
+        }
+      ]
+    }
+  },
+  "kw_weight": 15
+}

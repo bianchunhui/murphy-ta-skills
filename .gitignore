@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+
+# Local secrets (never commit)
+.env
+*.token
+
+# Raw copyrighted book extraction — DO NOT publish (pipeline intermediate only)
+dev/text/
